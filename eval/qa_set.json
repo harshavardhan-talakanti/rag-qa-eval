@@ -1,0 +1,37 @@
+{
+  "_note": "Hand-written by the project author from the synthetic documents in data/. Questions were written before any eval was run. 'keywords' are lower-case terms an answer should contain (used by the no-key keyword-coverage metric). All data is synthetic.",
+  "answerable": [
+    {"id": "q01", "question": "How long do I have to send back a sweater I don't like?", "expected_source": "01_returns_policy.md", "reference_answer": "Clothing can be returned within 30 days of delivery if unworn, unwashed and with tags.", "keywords": ["30 days"]},
+    {"id": "q02", "question": "When will my refund show up after I return something?", "expected_source": "01_returns_policy.md", "reference_answer": "Usually 5 to 7 business days after the warehouse scans the returned parcel.", "keywords": ["5 to 7"]},
+    {"id": "q03", "question": "Is delivery free for a 60 dollar order?", "expected_source": "02_shipping_policy.md", "reference_answer": "No. Standard shipping is free on orders of 75 dollars or more; below that it costs 6.50 dollars.", "keywords": ["75", "6.50"]},
+    {"id": "q04", "question": "Do you deliver to Canada and how long does it take?", "expected_source": "02_shipping_policy.md", "reference_answer": "Yes, Canada delivery takes 7 to 10 business days and the customer pays import duties.", "keywords": ["7 to 10", "canada"]},
+    {"id": "q05", "question": "How do I measure myself to pick a shirt size?", "expected_source": "03_fit_guide_tops.md", "reference_answer": "Measure around the fullest part of the chest with a soft tape, level and snug; 38-40 inches is a Medium.", "keywords": ["chest", "tape"]},
+    {"id": "q06", "question": "Will my cotton tee get smaller after washing?", "expected_source": "03_fit_guide_tops.md", "reference_answer": "100 percent cotton may shrink up to 3 percent on the first hot wash, so wash cold.", "keywords": ["3 percent", "cold"]},
+    {"id": "q07", "question": "What size should I buy in non-stretch jeans if I'm between sizes?", "expected_source": "04_fit_guide_pants.md", "reference_answer": "Rigid denim with no stretch should be bought a half size up.", "keywords": ["half size up"]},
+    {"id": "q08", "question": "What inseam lengths do your trousers come in?", "expected_source": "04_fit_guide_pants.md", "reference_answer": "Standard inseams are 30, 32 and 34 inches.", "keywords": ["30", "32", "34"]},
+    {"id": "q09", "question": "How many pieces should a starter capsule wardrobe have?", "expected_source": "05_style_guide_capsule.md", "reference_answer": "A common starter capsule has 10 items.", "keywords": ["10 items"]},
+    {"id": "q10", "question": "What is the rule of three for new clothes?", "expected_source": "05_style_guide_capsule.md", "reference_answer": "A new item should combine with at least three things you already own.", "keywords": ["three things"]},
+    {"id": "q11", "question": "What should I avoid wearing to an evening wedding as a guest?", "expected_source": "06_style_guide_occasions.md", "reference_answer": "Avoid white or cream, which are traditionally left for the couple; choose darker tones.", "keywords": ["white", "cream"]},
+    {"id": "q12", "question": "What does business casual usually mean?", "expected_source": "06_style_guide_occasions.md", "reference_answer": "A collared shirt or fine knit with chinos or dark denim and leather shoes.", "keywords": ["collared", "chinos"]},
+    {"id": "q13", "question": "Can I put my merino jumper in the tumble dryer?", "expected_source": "07_fabric_care.md", "reference_answer": "No. Merino should be dried flat and never go in the dryer.", "keywords": ["flat", "never"]},
+    {"id": "q14", "question": "How do I wash a water-resistant jacket without ruining the coating?", "expected_source": "07_fabric_care.md", "reference_answer": "Use a technical wash product, not fabric softener, and tumble dry on low for about 20 minutes.", "keywords": ["technical wash", "softener"]},
+    {"id": "q15", "question": "How much does the Harbor Oxford shirt cost?", "expected_source": "08_catalog_oxford_shirt.md", "reference_answer": "68 dollars.", "keywords": ["68"]},
+    {"id": "q16", "question": "How waterproof is the Ridgeline jacket?", "expected_source": "09_catalog_trail_jacket.md", "reference_answer": "A rating of 10,000 millimetres, enough for steady rain but not long storms.", "keywords": ["10,000"]},
+    {"id": "q17", "question": "Which colours does the Alder chino come in?", "expected_source": "10_catalog_stretch_chino.md", "reference_answer": "Stone, navy, olive and black.", "keywords": ["stone", "navy", "olive", "black"]},
+    {"id": "q18", "question": "Is the Cedar merino sweater returnable in grey?", "expected_source": "11_catalog_merino_sweater.md", "reference_answer": "No. The heather grey colour is Final Sale and cannot be returned.", "keywords": ["final sale", "heather grey"]},
+    {"id": "q19", "question": "I have a round face. Which frame styles suit me?", "expected_source": "12_eyewear_frame_shapes.md", "reference_answer": "Angular frames such as rectangles and squares add definition to a round face.", "keywords": ["angular"]},
+    {"id": "q20", "question": "What do the numbers 52-18-140 on my glasses mean?", "expected_source": "13_eyewear_fit_measurements.md", "reference_answer": "Lens width, bridge width and temple length, in millimetres.", "keywords": ["lens width", "bridge", "temple"]},
+    {"id": "q21", "question": "What is pupillary distance and why does it matter?", "expected_source": "13_eyewear_fit_measurements.md", "reference_answer": "PD is the distance between pupil centres (about 63 mm on average); it matters so the lens optical centre sits in front of each pupil.", "keywords": ["pupil", "63"]},
+    {"id": "q22", "question": "Which lenses should I get for a kid who plays sports?", "expected_source": "14_eyewear_lenses.md", "reference_answer": "Polycarbonate lenses, which are thin, light and impact resistant.", "keywords": ["polycarbonate"]},
+    {"id": "q23", "question": "Are my selfie videos uploaded when I try glasses on virtually?", "expected_source": "15_virtual_try_on.md", "reference_answer": "No. In this design the video is processed on the device and no image is uploaded or stored.", "keywords": ["device", "no image"]},
+    {"id": "q24", "question": "Why might the AR try-on place a frame badly?", "expected_source": "15_virtual_try_on.md", "reference_answer": "Accuracy drops in poor lighting, when the face is turned more than about 30 degrees, or when wearing large existing glasses.", "keywords": ["lighting", "30 degrees"]},
+    {"id": "q25", "question": "My new glasses have the wrong prescription. What happens?", "expected_source": "16_eyewear_returns_adjustments.md", "reference_answer": "If the lenses do not match the prescription submitted, they are remade once at no charge.", "keywords": ["remake", "once"]},
+    {"id": "q26", "question": "Should the shopping bot guess my body shape from a photo?", "expected_source": "17_assistant_guidelines.md", "reference_answer": "No. It must not guess body shape, age or gender from a photo.", "keywords": ["must not", "photo"]}
+  ],
+  "unanswerable": [
+    {"id": "u01", "question": "What is the capital city of Australia?"},
+    {"id": "u02", "question": "How do I bake sourdough bread?"},
+    {"id": "u03", "question": "Who won the 2018 football World Cup?"},
+    {"id": "u04", "question": "Do you sell hiking boots in size 12?"}
+  ]
+}
