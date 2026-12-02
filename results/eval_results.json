@@ -1,0 +1,479 @@
+{
+  "run_at": "2026-12-02T19:28:25+00:00",
+  "python": "3.13.5",
+  "config": {
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "chunk_words": 120,
+    "chunk_overlap": 20,
+    "top_k_for_generation": 4,
+    "min_score": 0.5
+  },
+  "metrics_run": [
+    "hit@k",
+    "mrr",
+    "keyword_coverage",
+    "abstention"
+  ],
+  "metrics_skipped": [
+    "llm_judge (correctness/faithfulness): no OPENAI_API_KEY set",
+    "ragas: not implemented in this repo"
+  ],
+  "generation_mode": "extractive",
+  "summary": {
+    "hit@1": 0.9615,
+    "hit@3": 1.0,
+    "hit@5": 1.0,
+    "mrr": 0.9808,
+    "n_answerable": 26,
+    "keyword_coverage_mean": 0.8397,
+    "abstained_on_out_of_scope": "3/4"
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "question": "How long do I have to send back a sweater I don't like?",
+      "expected_source": "01_returns_policy.md",
+      "retrieved_docs": [
+        "01_returns_policy.md",
+        "16_eyewear_returns_adjustments.md",
+        "02_shipping_policy.md",
+        "01_returns_policy.md",
+        "07_fabric_care.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Clothing and accessories can be returned within 30 days of the delivery date. Glasses can be returned within 14 days of delivery for a full refund if they are in good condition.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q02",
+      "question": "When will my refund show up after I return something?",
+      "expected_source": "01_returns_policy.md",
+      "retrieved_docs": [
+        "01_returns_policy.md",
+        "16_eyewear_returns_adjustments.md",
+        "01_returns_policy.md",
+        "02_shipping_policy.md",
+        "16_eyewear_returns_adjustments.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Refunds go back to the original payment method and usually arrive 5 to 7 business days after the warehouse scans the returned parcel. Glasses can be returned within 14 days of delivery for a full refund if they are in good condition.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q03",
+      "question": "Is delivery free for a 60 dollar order?",
+      "expected_source": "02_shipping_policy.md",
+      "retrieved_docs": [
+        "01_returns_policy.md",
+        "02_shipping_policy.md",
+        "02_shipping_policy.md",
+        "01_returns_policy.md",
+        "16_eyewear_returns_adjustments.md"
+      ],
+      "rank_of_expected": 2,
+      "answer": "Return shipping is free for orders of 50 dollars or more when the customer uses the prepaid label from the returns portal. Standard shipping takes 3 to 5 business days and is free on orders of 75 dollars or more.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 0.5
+    },
+    {
+      "id": "q04",
+      "question": "Do you deliver to Canada and how long does it take?",
+      "expected_source": "02_shipping_policy.md",
+      "retrieved_docs": [
+        "02_shipping_policy.md",
+        "02_shipping_policy.md",
+        "01_returns_policy.md",
+        "01_returns_policy.md",
+        "16_eyewear_returns_adjustments.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Express shipping takes 2 business days and costs 12.95 dollars. Delivery to Canada takes 7 to 10 business days and the customer pays any import duties.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q05",
+      "question": "How do I measure myself to pick a shirt size?",
+      "expected_source": "03_fit_guide_tops.md",
+      "retrieved_docs": [
+        "03_fit_guide_tops.md",
+        "03_fit_guide_tops.md",
+        "08_catalog_oxford_shirt.md",
+        "17_assistant_guidelines.md",
+        "17_assistant_guidelines.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "To find your size, measure around the fullest part of your chest with a soft tape, keeping the tape level and snug but not tight. If you are between two sizes, choose the larger size for relaxed or layering pieces and the smaller size for slim fit shirts you want to look tailored.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q06",
+      "question": "Will my cotton tee get smaller after washing?",
+      "expected_source": "03_fit_guide_tops.md",
+      "retrieved_docs": [
+        "03_fit_guide_tops.md",
+        "07_fabric_care.md",
+        "03_fit_guide_tops.md",
+        "07_fabric_care.md",
+        "08_catalog_oxford_shirt.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Tops made of 100 percent cotton may shrink up to 3 percent on the first hot wash, so washing cold is recommended to keep the fit. Washing hot may shrink it and fade colours.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q07",
+      "question": "What size should I buy in non-stretch jeans if I'm between sizes?",
+      "expected_source": "04_fit_guide_pants.md",
+      "retrieved_docs": [
+        "04_fit_guide_pants.md",
+        "04_fit_guide_pants.md",
+        "10_catalog_stretch_chino.md",
+        "03_fit_guide_tops.md",
+        "03_fit_guide_tops.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Rigid denim with no stretch should be bought a half size up if you are between sizes, because it softens but does not grow much. If you are between two sizes, choose the larger size for relaxed or layering pieces and the smaller size for slim fit shirts you want to look tailored.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q08",
+      "question": "What inseam lengths do your trousers come in?",
+      "expected_source": "04_fit_guide_pants.md",
+      "retrieved_docs": [
+        "04_fit_guide_pants.md",
+        "10_catalog_stretch_chino.md",
+        "04_fit_guide_pants.md",
+        "03_fit_guide_tops.md",
+        "03_fit_guide_tops.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "For pants, the two numbers that matter are waist and inseam. Inseam is the distance from the crotch seam to the bottom of the leg; our standard inseams are 30, 32 and 34 inches.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q09",
+      "question": "How many pieces should a starter capsule wardrobe have?",
+      "expected_source": "05_style_guide_capsule.md",
+      "retrieved_docs": [
+        "05_style_guide_capsule.md",
+        "05_style_guide_capsule.md",
+        "11_catalog_merino_sweater.md",
+        "03_fit_guide_tops.md",
+        "10_catalog_stretch_chino.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "A capsule wardrobe is a small set of pieces that all work together. A common starter capsule has 10 items: two shirts, two knit tops, one jacket, two pairs of pants, one pair of denim, one pair of shoes and one layering sweater.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q10",
+      "question": "What is the rule of three for new clothes?",
+      "expected_source": "05_style_guide_capsule.md",
+      "retrieved_docs": [
+        "05_style_guide_capsule.md",
+        "05_style_guide_capsule.md",
+        "17_assistant_guidelines.md",
+        "06_style_guide_occasions.md",
+        "03_fit_guide_tops.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Check each new item against the rule of three: it should combine with at least three things you already own. Look at the fabric weight, the stitching and whether the fit still works after washing.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q11",
+      "question": "What should I avoid wearing to an evening wedding as a guest?",
+      "expected_source": "06_style_guide_occasions.md",
+      "retrieved_docs": [
+        "06_style_guide_occasions.md",
+        "06_style_guide_occasions.md",
+        "05_style_guide_capsule.md",
+        "13_eyewear_fit_measurements.md",
+        "17_assistant_guidelines.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "For a wedding guest outfit, follow the dress code on the invitation. For an evening wedding, choose darker tones and avoid white or cream, which are traditionally left for the couple.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q12",
+      "question": "What does business casual usually mean?",
+      "expected_source": "06_style_guide_occasions.md",
+      "retrieved_docs": [
+        "06_style_guide_occasions.md",
+        "08_catalog_oxford_shirt.md",
+        "03_fit_guide_tops.md",
+        "17_assistant_guidelines.md",
+        "17_assistant_guidelines.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Business casual usually means a collared shirt or fine knit with chinos or dark denim and leather shoes. It is suitable for business casual and weekend wear.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q13",
+      "question": "Can I put my merino jumper in the tumble dryer?",
+      "expected_source": "07_fabric_care.md",
+      "retrieved_docs": [
+        "07_fabric_care.md",
+        "11_catalog_merino_sweater.md",
+        "07_fabric_care.md",
+        "10_catalog_stretch_chino.md",
+        "05_style_guide_capsule.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Our merino sweaters are treated so they are machine washable, but they should never go in the dryer. Care: machine wash cold and tumble dry low.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 0.5
+    },
+    {
+      "id": "q14",
+      "question": "How do I wash a water-resistant jacket without ruining the coating?",
+      "expected_source": "07_fabric_care.md",
+      "retrieved_docs": [
+        "07_fabric_care.md",
+        "07_fabric_care.md",
+        "09_catalog_trail_jacket.md",
+        "14_eyewear_lenses.md",
+        "05_style_guide_capsule.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Wash cold and remove it from the dryer while slightly damp to reduce creasing. Recycled polyester jackets with a water-resistant coating should be washed with a technical wash product rather than regular detergent, because fabric softener clogs the coating.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q15",
+      "question": "How much does the Harbor Oxford shirt cost?",
+      "expected_source": "08_catalog_oxford_shirt.md",
+      "retrieved_docs": [
+        "08_catalog_oxford_shirt.md",
+        "11_catalog_merino_sweater.md",
+        "01_returns_policy.md",
+        "03_fit_guide_tops.md",
+        "02_shipping_policy.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "The Harbor Oxford Shirt is a button-down shirt made from 100 percent organic cotton oxford cloth. It costs 68 dollars.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q16",
+      "question": "How waterproof is the Ridgeline jacket?",
+      "expected_source": "09_catalog_trail_jacket.md",
+      "retrieved_docs": [
+        "09_catalog_trail_jacket.md",
+        "07_fabric_care.md",
+        "12_eyewear_frame_shapes.md",
+        "10_catalog_stretch_chino.md",
+        "07_fabric_care.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "The Ridgeline Trail Jacket is a lightweight water-resistant jacket made from 100 percent recycled polyester. The outer fabric has a waterproof rating of 10,000 millimetres, which is enough for steady rain but not for long storms.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q17",
+      "question": "Which colours does the Alder chino come in?",
+      "expected_source": "10_catalog_stretch_chino.md",
+      "retrieved_docs": [
+        "10_catalog_stretch_chino.md",
+        "11_catalog_merino_sweater.md",
+        "06_style_guide_occasions.md",
+        "05_style_guide_capsule.md",
+        "05_style_guide_capsule.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "The Alder Stretch Chino is a mid-rise tapered pant made from 98 percent cotton and 2 percent elastane. Colours are stone, navy, olive and black.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q18",
+      "question": "Is the Cedar merino sweater returnable in grey?",
+      "expected_source": "11_catalog_merino_sweater.md",
+      "retrieved_docs": [
+        "11_catalog_merino_sweater.md",
+        "07_fabric_care.md",
+        "01_returns_policy.md",
+        "01_returns_policy.md",
+        "05_style_guide_capsule.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "The Cedar Merino Crew Sweater is a fine-gauge crew neck knit made from 100 percent extra-fine merino wool. It is a Final Sale item in the heather grey colour only, which cannot be returned.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q19",
+      "question": "I have a round face. Which frame styles suit me?",
+      "expected_source": "12_eyewear_frame_shapes.md",
+      "retrieved_docs": [
+        "12_eyewear_frame_shapes.md",
+        "12_eyewear_frame_shapes.md",
+        "13_eyewear_fit_measurements.md",
+        "15_virtual_try_on.md",
+        "15_virtual_try_on.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Frame shape should balance the shape of your face. For an oval face, most shapes work, so choose by style.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 0.0
+    },
+    {
+      "id": "q20",
+      "question": "What do the numbers 52-18-140 on my glasses mean?",
+      "expected_source": "13_eyewear_fit_measurements.md",
+      "retrieved_docs": [
+        "13_eyewear_fit_measurements.md",
+        "13_eyewear_fit_measurements.md",
+        "15_virtual_try_on.md",
+        "16_eyewear_returns_adjustments.md",
+        "15_virtual_try_on.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Every frame has three numbers printed inside the temple arm, for example 52-18-140. or when the person wears large existing glasses.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 0.3333333333333333
+    },
+    {
+      "id": "q21",
+      "question": "What is pupillary distance and why does it matter?",
+      "expected_source": "13_eyewear_fit_measurements.md",
+      "retrieved_docs": [
+        "13_eyewear_fit_measurements.md",
+        "15_virtual_try_on.md",
+        "13_eyewear_fit_measurements.md",
+        "14_eyewear_lenses.md",
+        "15_virtual_try_on.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Pupillary distance, or PD, is the distance in millimetres between the centres of your pupils. A correct PD matters for prescription lenses because the optical centre of each lens must sit in front of your pupil.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 0.5
+    },
+    {
+      "id": "q22",
+      "question": "Which lenses should I get for a kid who plays sports?",
+      "expected_source": "14_eyewear_lenses.md",
+      "retrieved_docs": [
+        "14_eyewear_lenses.md",
+        "12_eyewear_frame_shapes.md",
+        "14_eyewear_lenses.md",
+        "15_virtual_try_on.md",
+        "12_eyewear_frame_shapes.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Polycarbonate lenses are thin, light and impact resistant, which makes them the standard choice for children and sports. TR-90 is a flexible nylon that is good for sports and children.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q23",
+      "question": "Are my selfie videos uploaded when I try glasses on virtually?",
+      "expected_source": "15_virtual_try_on.md",
+      "retrieved_docs": [
+        "15_virtual_try_on.md",
+        "15_virtual_try_on.md",
+        "16_eyewear_returns_adjustments.md",
+        "13_eyewear_fit_measurements.md",
+        "16_eyewear_returns_adjustments.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "In this fictional design, the video is processed on the user's device and no image is uploaded or stored. The virtual try-on feature uses the phone or laptop camera to place a 3D model of a frame on your face in real time.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q24",
+      "question": "Why might the AR try-on place a frame badly?",
+      "expected_source": "15_virtual_try_on.md",
+      "retrieved_docs": [
+        "15_virtual_try_on.md",
+        "15_virtual_try_on.md",
+        "16_eyewear_returns_adjustments.md",
+        "13_eyewear_fit_measurements.md",
+        "12_eyewear_frame_shapes.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "The frame is positioned and scaled to match them. Try-on is meant for style and rough size, not for exact fit.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 0.0
+    },
+    {
+      "id": "q25",
+      "question": "My new glasses have the wrong prescription. What happens?",
+      "expected_source": "16_eyewear_returns_adjustments.md",
+      "retrieved_docs": [
+        "16_eyewear_returns_adjustments.md",
+        "16_eyewear_returns_adjustments.md",
+        "15_virtual_try_on.md",
+        "14_eyewear_lenses.md",
+        "15_virtual_try_on.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "Prescription lenses are made to order, so they cannot be refunded if the prescription entered was wrong. If the lenses do not match the prescription the customer submitted, we remake them once at no charge.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    },
+    {
+      "id": "q26",
+      "question": "Should the shopping bot guess my body shape from a photo?",
+      "expected_source": "17_assistant_guidelines.md",
+      "retrieved_docs": [
+        "17_assistant_guidelines.md",
+        "17_assistant_guidelines.md",
+        "15_virtual_try_on.md",
+        "15_virtual_try_on.md",
+        "12_eyewear_frame_shapes.md"
+      ],
+      "rank_of_expected": 1,
+      "answer": "say that sizing varies by person. It must not guess a person's body shape, age or gender from a photo.",
+      "answer_mode": "extractive",
+      "keyword_coverage": 1.0
+    }
+  ],
+  "out_of_scope": [
+    {
+      "id": "u01",
+      "question": "What is the capital city of Australia?",
+      "top_score": 0.4223187565803528,
+      "answer": "I couldn't find that in the indexed documents.",
+      "abstained": true
+    },
+    {
+      "id": "u02",
+      "question": "How do I bake sourdough bread?",
+      "top_score": 0.493593692779541,
+      "answer": "I couldn't find that in the indexed documents.",
+      "abstained": true
+    },
+    {
+      "id": "u03",
+      "question": "Who won the 2018 football World Cup?",
+      "top_score": 0.4117390513420105,
+      "answer": "I couldn't find that in the indexed documents.",
+      "abstained": true
+    },
+    {
+      "id": "u04",
+      "question": "Do you sell hiking boots in size 12?",
+      "top_score": 0.5896215438842773,
+      "answer": "Sizes run from Small to XXL. Rigid denim with no stretch should be bought a half size up if you are between sizes, because it softens but does not grow much.",
+      "abstained": false
+    }
+  ]
+}
